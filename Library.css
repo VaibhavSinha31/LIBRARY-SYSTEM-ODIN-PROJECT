@@ -1,0 +1,230 @@
+body {
+    background-image: url('GALLERY/Library_background.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    margin: 0;
+
+}
+
+
+#mozilla-headline{
+  font-family: "Mozilla Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    font-size: large;
+}
+
+
+#mozilla-text {
+  font-family: "Mozilla Text", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 450;
+  font-style: normal;
+}
+
+input[type="checkbox"] {
+    width: 25px;
+    height: 25px;
+    accent-color: red;
+    /* margin-bottom: 15px; */
+}
+
+.myTable {
+  height: auto;
+  width: 100%;
+  max-width: 700px;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.div1 {
+    display: flex;
+    width: 100%;
+    height: 15vh;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    outline: #000000;
+    border: #000000;
+    font-size: 60px;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.div2 {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3rem;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.form, .display-shelf {
+    /* border: 2px solid rgb(127, 217, 255); */
+    border-radius: 1rem;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    /* height: 70px; */
+}
+
+.form {
+    width: 400px;
+    height: 55vh;
+}
+
+.display-shelf {
+    width: 700px;
+    height: 60vh;
+    overflow-y: auto;
+}
+
+.form-inside, .display-shelf-inside {
+
+    /* border: 2px solid rgb(127, 217, 255); */
+    border-radius: 0.5rem;
+    padding: 15px;
+}
+
+.form-inside {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 50vh;
+    color: white;
+    font-size: large;
+
+}
+
+.display-shelf-inside
+{
+    background-color: rgba(255, 255, 255, 0.8);
+    height: 55vh;
+}
+
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    background-color: #e2e8f0;
+    border-radius: 25px;
+    padding: 5px 15px;
+    height: 30px;
+}
+
+.search input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 14px;
+    width: 100%;
+}
+
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #00a1e0;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #008cc9;
+}   
+ 
+.table-description {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    background-color: #00a1e0;
+    gap: 0.5rem;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.read-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    gap: 4rem;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.display-shelf::-webkit-scrollbar {
+    width: 10px;
+}
+
+.display-shelf::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.display-shelf::-webkit-scrollbar-thumb {
+    background: #888;
+}
+
+.display-shelf::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+
+/* Row background alternation */
+.row-white {
+  background-color: white;
+}
+
+.row-gray {
+  background-color: #f2f2f2;
+}
+
+/* All table box styling */
+.box {
+  padding: 10px;
+  text-align: center;
+  font-weight: 600;
+  font-family: sans-serif;
+  font-size: 0.95rem;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Image icons */
+.icon-img {
+  width: 25px;
+  height: 25px;
+  display: block;
+  margin: auto;
+}
+
+/* Delete image can be smaller or styled differently if you want */
+.delete-icon {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+.delete-icon:hover {
+  transform: scale(1.1);
+}

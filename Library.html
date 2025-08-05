@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BOOK LIBRARY</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@1,300&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Library.css">
+
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Mozilla+Text:wght@200..700&display=swap');
+    </style>
+
+    <script>
+        function bkcfunction(x) {
+        x.style.background = "yellow";
+        }
+        function refreshFunction() {
+        alert("Oops!!, The Exisiting Data will be erased");
+        }
+
+        window.onbeforeunload = function() 
+        {
+        return "Oops! The Page Data is Removed";
+        };
+    </script>
+</head>
+<body onload="refreshFunction()">
+  <div class="div1" id="intel-one-mono"><b><u>Library System</u></b></div>
+
+  <div class="div2">
+    <!-- Form Section -->
+    <div class="form" style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+      <div class="form-inside">
+        <label>Name</label>
+        <div class="search">
+          <input type="text" id="bookName" onfocus="bkcfunction(this)">
+        </div>
+
+        <label>Author</label>
+        <div class="search">
+          <input type="text" id="bookAuthor" onfocus="bkcfunction(this)">
+        </div>
+
+        <label>Number of Pages</label>
+        <div class="search">
+          <input type="number" id="bookPages" onfocus="bkcfunction(this)">
+        </div>
+
+        <div class="read-section">
+          <label for="checkbox">Read / Not?</label>
+          <input type="checkbox" id="checkbox" class="checkbox">
+        </div>  
+
+        <div class="ADD">
+          <button type="button" class="button" onclick="insRow('myTable')">Add to Library</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Display Section -->
+    <div class="display-shelf">
+      <div class="display-shelf-inside">
+        <div class="table-description" id="mozilla-headline">
+          <p>Name</p>
+          <p>Author</p>
+          <p>UUID</p>
+          <p>Read</p>
+          <p>Pages</p>
+          <p>Delete</p>
+        </div>
+
+        <table id="myTable" class="myTable" id="mozilla-text">
+          <!-- Dynamic rows will be inserted here -->
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="Library.js"></script>
+</body>
+</html>
